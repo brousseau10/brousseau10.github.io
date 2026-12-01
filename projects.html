@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Projects by Olivia Brousseau, including an upcoming JavaScript game assignment." />
+    <meta name="description" content="Projects by Olivia Brousseau, including a playable Flappy Bird style arcade game." />
     <meta name="theme-color" content="#101d36" />
     <title>Projects | Olivia Brousseau</title>
     <link rel="stylesheet" href="styles.css" />
@@ -19,7 +19,7 @@
           <a href="projects.html" aria-current="page">Projects</a>
         </div>
       </nav>
-      <div class="page-heading"><p class="eyebrow"><span class="eyebrow-line"></span> Work in progress</p><h1>Projects<span>.</span></h1></div>
+      <div class="page-heading"><p class="eyebrow"><span class="eyebrow-line"></span> Interactive project</p><h1>Projects<span>.</span></h1></div>
       <div class="page-index" aria-hidden="true">03 <span>/ 03</span></div>
     </header>
     <main id="main" class="projects page-projects">
@@ -31,13 +31,17 @@
         </div>
         <div class="project-grid">
           <article class="project-card">
-            <div class="project-topline"><span class="project-number">01</span><span class="project-status"><span></span> In progress</span></div>
-            <div class="project-visual" aria-hidden="true"><div class="game-window"><span></span><span></span><span></span><div class="game-board"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+            <div class="project-topline"><span class="project-number">01</span><span class="project-status"><span></span> Playable now</span></div>
             <div class="project-info">
-              <p class="project-kicker">JavaScript · Assignment 3</p>
-              <h3>Assignment 3: JavaScript Game</h3>
-              <p class="coming-soon">Coming soon</p>
-              <p class="game-note">This project will be playable here when it is ready.</p>
+              <p class="project-kicker">JavaScript · Arcade game</p>
+              <h3>Flappy Bird</h3>
+              <p class="game-note">Guide the bird through the pipes. Tap, click, or press Space to flap.</p>
+            </div>
+            <div class="arcade-shell">
+              <div class="arcade-hud"><span>BEST <b id="best-score">0</b></span><span>SCORE <b id="score">0</b></span></div>
+              <canvas id="flappy-game" width="480" height="600" role="img" aria-label="Flappy Bird arcade game. Tap, click, or press Space to flap through the pipes."></canvas>
+              <div class="arcade-actions"><button id="flap-button" class="arcade-button" type="button">Flap</button><button id="restart-button" class="arcade-button arcade-button-secondary" type="button">Restart</button></div>
+              <p id="game-status" class="game-status" aria-live="polite">Ready? Press Space or Flap to start.</p>
             </div>
           </article>
           <a class="github-card" href="https://github.com/brousseau10" target="_blank" rel="noopener noreferrer" aria-label="Visit Olivia Brousseau's GitHub profile (opens in a new tab)">
@@ -54,5 +58,6 @@
       <p>Olivia Brousseau <span>·</span> Enter the World of Artificial Intelligence</p>
       <a class="back-to-top" href="about.html">About Olivia ↑</a>
     </footer>
+    <script src="flappy-bird.js" defer></script>
   </body>
 </html>
