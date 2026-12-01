@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Projects by Olivia Brousseau, including a playable Flappy Bird style arcade game." />
+    <meta name="description" content="Projects by Olivia Brousseau, including a playable UFO laser-gate arcade game." />
     <meta name="theme-color" content="#101d36" />
     <title>Projects | Olivia Brousseau</title>
     <link rel="stylesheet" href="styles.css" />
@@ -34,14 +34,14 @@
             <div class="project-topline"><span class="project-number">01</span><span class="project-status"><span></span> Playable now</span></div>
             <div class="project-info">
               <p class="project-kicker">JavaScript · Arcade game</p>
-              <h3>Flappy Bird</h3>
-              <p class="game-note">Guide the bird through the pipes. Tap, click, or press Space to flap.</p>
+              <h3>UFO: Laser Run</h3>
+              <p class="game-note">Pilot a UFO through laser gates in outer space. Tap, click, or press Space to fire the thrusters.</p>
             </div>
             <div class="arcade-shell">
               <div class="arcade-hud"><span>BEST <b id="best-score">0</b></span><span>SCORE <b id="score">0</b></span></div>
-              <canvas id="flappy-game" width="480" height="600" role="img" aria-label="Flappy Bird arcade game. Tap, click, or press Space to flap through the pipes."></canvas>
-              <div class="arcade-actions"><button id="flap-button" class="arcade-button" type="button">Flap</button><button id="restart-button" class="arcade-button arcade-button-secondary" type="button">Restart</button></div>
-              <p id="game-status" class="game-status" aria-live="polite">Ready? Press Space or Flap to start.</p>
+              <canvas id="ufo-game" width="480" height="600" role="img" aria-label="UFO Laser Run arcade game. Tap, click, or press Space to fire thrusters and weave between laser gates."></canvas>
+              <div class="arcade-actions"><button id="thrust-button" class="arcade-button" type="button">Fire thrusters</button><button id="restart-button" class="arcade-button arcade-button-secondary" type="button">Restart</button></div>
+              <p id="game-status" class="game-status" aria-live="polite">Ready? Press Space or Fire thrusters to launch.</p>
             </div>
           </article>
           <a class="github-card" href="https://github.com/brousseau10" target="_blank" rel="noopener noreferrer" aria-label="Visit Olivia Brousseau's GitHub profile (opens in a new tab)">
@@ -58,6 +58,6 @@
       <p>Olivia Brousseau <span>·</span> Enter the World of Artificial Intelligence</p>
       <a class="back-to-top" href="about.html">About Olivia ↑</a>
     </footer>
-    <script src="flappy-bird.js" defer></script>
+    <script src="ufo-gates.js" defer></script>
   </body>
 </html>
