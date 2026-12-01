@@ -266,7 +266,7 @@
     drawBackground();
     for (const gate of gates) drawGate(gate);
     drawUfo();
-    if (state === 'ready') drawOverlay('UFO: LASER RUN', 'TAP OR PRESS SPACE TO LAUNCH');
+    if (state === 'ready') drawOverlay('UFO GO!', 'TAP OR PRESS SPACE TO LAUNCH');
     if (state === 'over') drawOverlay('FLIGHT ENDED', `SCORE ${score}  ·  BEST ${best}`);
   }
 
