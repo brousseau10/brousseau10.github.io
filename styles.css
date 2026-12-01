@@ -78,7 +78,7 @@ h1 span { color: var(--blue); }
 .arcade-shell { margin-top: 1.35rem; padding: .85rem; border: 1px solid rgba(146,184,232,.25); border-radius: 6px; background: #0b162a; }
 .arcade-hud { display: flex; justify-content: space-between; padding: 0 .1rem .65rem; color: #9aabc2; font: 400 .62rem var(--mono); letter-spacing: .08em; }
 .arcade-hud b { margin-left: .35rem; color: #fff; font-weight: 500; }
-#flappy-game { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border: 1px solid rgba(146,184,232,.22); border-radius: 3px; background: #a9c9e8; touch-action: manipulation; }
+#ufo-game { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border: 1px solid rgba(146,184,232,.22); border-radius: 3px; background: #08111f; touch-action: manipulation; }
 .arcade-actions { display: flex; gap: .55rem; margin-top: .7rem; }
 .arcade-button { flex: 1; min-height: 42px; border: 1px solid #a9c9e8; border-radius: 3px; color: var(--navy); background: #dbe8f5; font: 500 .72rem var(--mono); cursor: pointer; transition: background .2s, transform .2s; }
 .arcade-button:hover { background: #fff; transform: translateY(-1px); }
